@@ -18,7 +18,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 257 天，维护活跃度低",
+      "最近一次提交距今 258 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -106,7 +106,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 270 天，维护活跃度低",
+      "最近一次提交距今 271 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -233,7 +233,7 @@
     "description": "🛡️ Audit and verify OpenClaw skills for safety, ensuring quality with 395 safe skills from an in-depth analysis of over 4,000 entries."
   },
   {
-    "total": 50,
+    "total": 51,
     "level": "CAUTION",
     "label": "🔶 仅限受控环境测试",
     "breakdown": {
@@ -242,7 +242,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 85,
+        "score": 86,
         "weight": "30%"
       },
       "reputation": {
@@ -301,7 +301,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 70,
+        "score": 69,
         "weight": "30%"
       },
       "reputation": {
@@ -609,7 +609,7 @@
       "检测到 5 处危险系统调用（exec/subprocess等）",
       "检测到 5 处网络外发调用且 README 无说明",
       "检测到 9 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 235 天，维护活跃度低",
+      "最近一次提交距今 236 天，维护活跃度低",
       "Issue 中出现 2 次安全相关负面词汇"
     ],
     "owner": "ReScienceLab",
@@ -628,7 +628,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 51,
+        "score": 50,
         "weight": "30%"
       },
       "reputation": {
@@ -674,7 +674,7 @@
     "repo": "openguardrails",
     "repo_url": "https://github.com/openguardrails/openguardrails",
     "stars": 377,
-    "description": "Open-source guardrails for any AI agent"
+    "description": "Open source guardrails for any AI agent. Write a policy once. Enforce it across your agents, tools, and workflows. Manage the fastest AI gateway, guardrails, tool permissions, sandboxes and endpoint agents in one console."
   },
   {
     "total": 79,
@@ -778,7 +778,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 96,
+        "score": 95,
         "weight": "30%"
       },
       "reputation": {
@@ -849,8 +849,8 @@
     "flags": [
       "README 未声明所需权限",
       "检测到 5 处危险系统调用（exec/subprocess等）",
-      "最近一次提交距今 274 天，维护活跃度低",
-      "Issue 平均关闭时长 149 天",
+      "最近一次提交距今 275 天，维护活跃度低",
+      "Issue 平均关闭时长 148 天",
       "未检测到语义化版本号或 Release 记录",
       "发布者仅有 2 个公开仓库，背景单薄"
     ],
@@ -1058,7 +1058,7 @@
     },
     "flags": [
       "检测到 1 处危险系统调用（exec/subprocess等）",
-      "最近一次提交距今 279 天，维护活跃度低",
+      "最近一次提交距今 280 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知"
     ],
     "owner": "lijiejoy",
@@ -1176,7 +1176,7 @@
     },
     "flags": [
       "检测到 7 处危险系统调用（exec/subprocess等）",
-      "最近一次提交距今 261 天，维护活跃度低",
+      "最近一次提交距今 262 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知"
     ],
     "owner": "rodrigouroz",
@@ -1195,7 +1195,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 83,
+        "score": 85,
         "weight": "30%"
       },
       "reputation": {
@@ -1205,8 +1205,8 @@
     },
     "flags": [
       "检测到 3 处危险系统调用（exec/subprocess等）",
-      "Issue 平均关闭时长 50 天",
-      "Issue 中出现 6 次安全相关负面词汇"
+      "Issue 平均关闭时长 44 天",
+      "Issue 中出现 8 次安全相关负面词汇"
     ],
     "owner": "tencent-connect",
     "repo": "openclaw-qqbot",
@@ -1240,7 +1240,7 @@
     "owner": "alirezarezvani",
     "repo": "claude-skills",
     "repo_url": "https://github.com/alirezarezvani/claude-skills",
-    "stars": 31263,
+    "stars": 31273,
     "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
   },
   {
@@ -1264,7 +1264,7 @@
     "flags": [
       "检测到 1528 处危险系统调用（exec/subprocess等）",
       "检测到 570 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 258 天，维护活跃度低",
+      "最近一次提交距今 259 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录",
       "Issue 中出现 1 次安全相关负面词汇"
     ],
@@ -1284,7 +1284,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 44,
+        "score": 45,
         "weight": "30%"
       },
       "reputation": {
@@ -1302,34 +1302,6 @@
     "repo": "F2A",
     "repo_url": "https://github.com/LuciusCao/F2A",
     "stars": 0,
-    "description": null
-  },
-  {
-    "total": 86,
-    "level": "SAFE",
-    "label": "✅ 推荐使用",
-    "breakdown": {
-      "safety": {
-        "score": 100,
-        "weight": "50%"
-      },
-      "maintenance": {
-        "score": 53,
-        "weight": "30%"
-      },
-      "reputation": {
-        "score": 100,
-        "weight": "20%"
-      }
-    },
-    "flags": [
-      "无已关闭 Issue 记录，响应速度未知",
-      "未检测到语义化版本号或 Release 记录"
-    ],
-    "owner": "win4r",
-    "repo": "OpenClaw-Skill",
-    "repo_url": "https://github.com/win4r/OpenClaw-Skill",
-    "stars": 314,
     "description": null
   },
   {
@@ -1355,7 +1327,7 @@
       "检测到 1 处危险系统调用（exec/subprocess等）",
       "检测到 1 处网络外发调用且 README 无说明",
       "检测到 8 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 279 天，维护活跃度低",
+      "最近一次提交距今 280 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -1448,7 +1420,7 @@
     "flags": [
       "检测到 7 处危险系统调用（exec/subprocess等）",
       "检测到 27 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 198 天，维护活跃度低",
+      "最近一次提交距今 199 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录",
       "Issue 中出现 2 次安全相关负面词汇"
     ],
@@ -1511,7 +1483,7 @@
       "README 未声明所需权限",
       "检测到 1 处危险系统调用（exec/subprocess等）",
       "检测到 1 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 279 天，维护活跃度低",
+      "最近一次提交距今 280 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -1531,7 +1503,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 95,
+        "score": 94,
         "weight": "30%"
       },
       "reputation": {
@@ -1631,7 +1603,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 270 天，维护活跃度低",
+      "最近一次提交距今 271 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -1660,7 +1632,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 270 天，维护活跃度低",
+      "最近一次提交距今 271 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -1689,7 +1661,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 270 天，维护活跃度低",
+      "最近一次提交距今 271 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -2787,16 +2759,16 @@
       "检测到 367 处危险系统调用（exec/subprocess等）",
       "检测到 7 处网络外发调用且 README 无说明",
       "检测到 1170 处环境变量/文件/剪贴板访问",
-      "Issue 中出现 11 次安全相关负面词汇"
+      "Issue 中出现 8 次安全相关负面词汇"
     ],
     "owner": "CherryHQ",
     "repo": "cherry-studio",
     "repo_url": "https://github.com/CherryHQ/cherry-studio",
-    "stars": 54417,
+    "stars": 54423,
     "description": "Your AI workspace for models, agents, and productivity."
   },
   {
-    "total": 78,
+    "total": 77,
     "level": "REVIEW",
     "label": "⚠️  建议人工复核后使用",
     "breakdown": {
@@ -2805,7 +2777,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 25,
+        "score": 24,
         "weight": "30%"
       },
       "reputation": {
@@ -2814,7 +2786,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 273 天，维护活跃度低",
+      "最近一次提交距今 274 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -2846,7 +2818,7 @@
       "检测到 94 处危险系统调用（exec/subprocess等）",
       "检测到 1 处网络外发调用且 README 无说明",
       "检测到 3 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 214 天，维护活跃度低",
+      "最近一次提交距今 215 天，维护活跃度低",
       "Issue 中出现 11 次安全相关负面词汇"
     ],
     "owner": "reflectt",
@@ -2875,7 +2847,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 267 天，维护活跃度低",
+      "最近一次提交距今 268 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -2992,7 +2964,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 229 天，维护活跃度低",
+      "最近一次提交距今 230 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录",
       "Issue 中出现 17 次安全相关负面词汇"
     ],
@@ -3327,7 +3299,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 277 天，维护活跃度低",
+      "最近一次提交距今 278 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -3467,7 +3439,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 25,
+        "score": 24,
         "weight": "30%"
       },
       "reputation": {
@@ -3477,7 +3449,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 273 天，维护活跃度低",
+      "最近一次提交距今 274 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -3570,7 +3542,7 @@
       "检测到 1 处危险系统调用（exec/subprocess等）",
       "检测到 14 处网络外发调用且 README 无说明",
       "检测到 12 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 272 天，维护活跃度低",
+      "最近一次提交距今 273 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -3600,7 +3572,7 @@
     },
     "flags": [
       "检测到 1 处网络外发调用且 README 无说明",
-      "最近一次提交距今 270 天，维护活跃度低",
+      "最近一次提交距今 271 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录",
       "发布者仅有 1 个公开仓库，背景单薄"
@@ -3966,7 +3938,7 @@
       "README 未声明所需权限",
       "检测到 848 处危险系统调用（exec/subprocess等）",
       "检测到 214 处网络外发调用且 README 无说明",
-      "检测到 980 处环境变量/文件/剪贴板访问",
+      "检测到 981 处环境变量/文件/剪贴板访问",
       "Issue 中出现 2 次安全相关负面词汇"
     ],
     "owner": "vllm-project",
@@ -4235,7 +4207,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 274 天，维护活跃度低",
+      "最近一次提交距今 275 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -4411,7 +4383,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 277 天，维护活跃度低",
+      "最近一次提交距今 278 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -4455,7 +4427,7 @@
     "description": "store agent-created results"
   },
   {
-    "total": 63,
+    "total": 62,
     "level": "CAUTION",
     "label": "🔶 仅限受控环境测试",
     "breakdown": {
@@ -4464,7 +4436,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 26,
+        "score": 25,
         "weight": "30%"
       },
       "reputation": {
@@ -4474,7 +4446,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 264 天，维护活跃度低",
+      "最近一次提交距今 265 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -4505,7 +4477,7 @@
     "flags": [
       "README 未声明所需权限",
       "检测到 1 处网络外发调用且 README 无说明",
-      "最近一次提交距今 263 天，维护活跃度低",
+      "最近一次提交距今 264 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -4564,7 +4536,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 279 天，维护活跃度低",
+      "最近一次提交距今 280 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -4727,7 +4699,7 @@
     "description": "Claw skill for building GenLayer Intelligent Contracts - Python smart contracts with LLM calls and web access"
   },
   {
-    "total": 86,
+    "total": 89,
     "level": "SAFE",
     "label": "✅ 推荐使用",
     "breakdown": {
@@ -4740,13 +4712,12 @@
         "weight": "30%"
       },
       "reputation": {
-        "score": 35,
+        "score": 50,
         "weight": "20%"
       }
     },
     "flags": [
-      "Issue 中出现 5 次安全相关负面词汇",
-      "发布者仅有 2 个公开仓库，背景单薄"
+      "Issue 中出现 5 次安全相关负面词汇"
     ],
     "owner": "7schmiede",
     "repo": "claw-skill-hookaido",
@@ -4928,7 +4899,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 279 天，维护活跃度低",
+      "最近一次提交距今 280 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知"
     ],
     "owner": "rogerwu188",
@@ -4957,7 +4928,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 279 天，维护活跃度低",
+      "最近一次提交距今 280 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录",
       "发布者仅有 2 个公开仓库，背景单薄"
@@ -5017,7 +4988,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 279 天，维护活跃度低",
+      "最近一次提交距今 280 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知"
     ],
     "owner": "vince-winkintel",
@@ -5436,7 +5407,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 271 天，维护活跃度低",
+      "最近一次提交距今 272 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -6090,7 +6061,7 @@
     "flags": [
       "检测到 2 处危险系统调用（exec/subprocess等）",
       "检测到 40 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 256 天，维护活跃度低",
+      "最近一次提交距今 257 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -6358,7 +6329,7 @@
       "检测到 1 处危险系统调用（exec/subprocess等）",
       "检测到 2 处网络外发调用且 README 无说明",
       "检测到 13 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 187 天，维护活跃度低",
+      "最近一次提交距今 188 天，维护活跃度低",
       "Issue 中出现 1 次安全相关负面词汇",
       "发布者仅有 1 个公开仓库，背景单薄"
     ],
@@ -6612,7 +6583,7 @@
     "description": null
   },
   {
-    "total": 43,
+    "total": 42,
     "level": "CAUTION",
     "label": "🔶 仅限受控环境测试",
     "breakdown": {
@@ -6621,7 +6592,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 26,
+        "score": 25,
         "weight": "30%"
       },
       "reputation": {
@@ -6634,7 +6605,7 @@
       "检测到 1 处危险系统调用（exec/subprocess等）",
       "检测到 5 处网络外发调用且 README 无说明",
       "检测到 8 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 264 天，维护活跃度低",
+      "最近一次提交距今 265 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -6753,7 +6724,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 271 天，维护活跃度低",
+      "最近一次提交距今 272 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录"
     ],
     "owner": "moltenbot000",
@@ -6853,7 +6824,7 @@
     "description": null
   },
   {
-    "total": 30,
+    "total": 29,
     "level": "DANGER",
     "label": "❌ 禁止在生产环境使用",
     "breakdown": {
@@ -6862,7 +6833,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 32,
+        "score": 31,
         "weight": "30%"
       },
       "reputation": {
@@ -6875,7 +6846,7 @@
       "检测到 10 处危险系统调用（exec/subprocess等）",
       "检测到 90 处网络外发调用且 README 无说明",
       "检测到 203 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 209 天，维护活跃度低",
+      "最近一次提交距今 210 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -7144,7 +7115,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 251 天，维护活跃度低",
+      "最近一次提交距今 252 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录",
       "发布者仅有 2 个公开仓库，背景单薄"
@@ -7215,7 +7186,7 @@
     "description": "We needed per-group memory isolation for multi-agent OpenClaw setups. Checked seven plugins, four papers, every framework we could find. Nobody had it. Four layers, fail-closed routing, convention-based pools."
   },
   {
-    "total": 60,
+    "total": 59,
     "level": "CAUTION",
     "label": "🔶 仅限受控环境测试",
     "breakdown": {
@@ -7224,7 +7195,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 25,
+        "score": 24,
         "weight": "30%"
       },
       "reputation": {
@@ -7234,7 +7205,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 273 天，维护活跃度低",
+      "最近一次提交距今 274 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录",
       "发布者仅有 1 个公开仓库，背景单薄"
@@ -7267,7 +7238,7 @@
       "检测到 3 处危险系统调用（exec/subprocess等）",
       "检测到 1 处网络外发调用且 README 无说明",
       "检测到 6 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 272 天，维护活跃度低",
+      "最近一次提交距今 273 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录",
       "Issue 中出现 11 次安全相关负面词汇"
     ],
@@ -7278,7 +7249,7 @@
     "description": null
   },
   {
-    "total": 78,
+    "total": 77,
     "level": "REVIEW",
     "label": "⚠️  建议人工复核后使用",
     "breakdown": {
@@ -7287,7 +7258,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 25,
+        "score": 24,
         "weight": "30%"
       },
       "reputation": {
@@ -7296,7 +7267,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 273 天，维护活跃度低",
+      "最近一次提交距今 274 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -7538,7 +7509,7 @@
     "flags": [
       "README 未声明所需权限",
       "检测到 4 处危险系统调用（exec/subprocess等）",
-      "最近一次提交距今 266 天，维护活跃度低",
+      "最近一次提交距今 267 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -8013,7 +7984,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 249 天，维护活跃度低",
+      "最近一次提交距今 250 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -8338,7 +8309,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 261 天，维护活跃度低",
+      "最近一次提交距今 262 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录",
       "Issue 中出现 1 次安全相关负面词汇"
     ],
@@ -8399,7 +8370,7 @@
     "flags": [
       "检测到 1 处危险系统调用（exec/subprocess等）",
       "检测到 10 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 186 天，维护活跃度低",
+      "最近一次提交距今 187 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知"
     ],
     "owner": "omarnagy91",
@@ -8458,7 +8429,7 @@
     "flags": [
       "检测到 24 处网络外发调用且 README 无说明",
       "检测到 2 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 190 天，维护活跃度低",
+      "最近一次提交距今 191 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录"
     ],
     "owner": "r3dlex",
@@ -8610,7 +8581,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 262 天，维护活跃度低",
+      "最近一次提交距今 263 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -9707,7 +9678,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 259 天，维护活跃度低",
+      "最近一次提交距今 260 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -10904,7 +10875,7 @@
     "flags": [
       "README 未声明所需权限",
       "检测到 12 处危险系统调用（exec/subprocess等）",
-      "最近一次提交距今 250 天，维护活跃度低",
+      "最近一次提交距今 251 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录",
       "Issue 中出现 3 次安全相关负面词汇"
     ],
@@ -10965,7 +10936,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 253 天，维护活跃度低",
+      "最近一次提交距今 254 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -10997,7 +10968,7 @@
       "检测到 51 处危险系统调用（exec/subprocess等）",
       "检测到 24 处网络外发调用且 README 无说明",
       "检测到 91 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 253 天，维护活跃度低",
+      "最近一次提交距今 254 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -11027,7 +10998,7 @@
     },
     "flags": [
       "检测到 1 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 253 天，维护活跃度低",
+      "最近一次提交距今 254 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -11124,7 +11095,7 @@
     "owner": "GridLtd-ProductDev",
     "repo": "narrator-ai-cli-skill",
     "repo_url": "https://github.com/GridLtd-ProductDev/narrator-ai-cli-skill",
-    "stars": 3493,
+    "stars": 3495,
     "description": "AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用"
   },
   {
@@ -11721,7 +11692,7 @@
     "flags": [
       "检测到 1 处网络外发调用且 README 无说明",
       "检测到 2 处环境变量/文件/剪贴板访问",
-      "Issue 平均关闭时长 116 天",
+      "Issue 平均关闭时长 115 天",
       "未检测到语义化版本号或 Release 记录",
       "发布者仅有 2 个公开仓库，背景单薄"
     ],
@@ -11906,7 +11877,7 @@
     "owner": "ClawBio",
     "repo": "ClawBio",
     "repo_url": "https://github.com/ClawBio/ClawBio",
-    "stars": 1229,
+    "stars": 1230,
     "description": "🦖 ClawBio - The first bioinformatics-native AI agent skill library. Local-first. Reproducible. Open. Free."
   },
   {
@@ -11937,7 +11908,7 @@
     "owner": "Unclecheng-li",
     "repo": "VulnClaw",
     "repo_url": "https://github.com/Unclecheng-li/VulnClaw",
-    "stars": 4088,
+    "stars": 4089,
     "description": "基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「信息收集 → 漏洞发现 → 漏洞利用 → 报告生成」全流程。"
   },
   {
@@ -12325,7 +12296,7 @@
     "description": "⭐ OpenClaw/ShibaClaw skill for Star Citizen trade data via UEXcorp API"
   },
   {
-    "total": 44,
+    "total": 43,
     "level": "CAUTION",
     "label": "🔶 仅限受控环境测试",
     "breakdown": {
@@ -12334,7 +12305,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 29,
+        "score": 28,
         "weight": "30%"
       },
       "reputation": {
@@ -12346,7 +12317,7 @@
       "检测到 26 处危险系统调用（exec/subprocess等）",
       "检测到 27 处网络外发调用且 README 无说明",
       "检测到 42 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 237 天，维护活跃度低",
+      "最近一次提交距今 238 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -12467,7 +12438,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 235 天，维护活跃度低",
+      "最近一次提交距今 236 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录"
     ],
     "owner": "EricZequan",
@@ -12527,7 +12498,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 239 天，维护活跃度低",
+      "最近一次提交距今 240 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知"
     ],
     "owner": "liubindashen",
@@ -12556,7 +12527,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 239 天，维护活跃度低",
+      "最近一次提交距今 240 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -12635,7 +12606,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 97,
+        "score": 98,
         "weight": "30%"
       },
       "reputation": {
@@ -12853,7 +12824,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 189 天，维护活跃度低",
+      "最近一次提交距今 190 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -12884,7 +12855,7 @@
     "flags": [
       "README 未声明所需权限",
       "检测到 1 处危险系统调用（exec/subprocess等）",
-      "最近一次提交距今 223 天，维护活跃度低",
+      "最近一次提交距今 224 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -13097,7 +13068,7 @@
       "检测到 2 处危险系统调用（exec/subprocess等）",
       "检测到 1 处网络外发调用且 README 无说明",
       "检测到 12 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 229 天，维护活跃度低",
+      "最近一次提交距今 230 天，维护活跃度低",
       "Issue 平均关闭时长 40 天",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -13188,7 +13159,7 @@
       "README 未声明所需权限",
       "检测到 1 处网络外发调用且 README 无说明",
       "检测到 1 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 231 天，维护活跃度低",
+      "最近一次提交距今 232 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -13219,7 +13190,7 @@
     "flags": [
       "README 未声明所需权限",
       "检测到 4 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 231 天，维护活跃度低",
+      "最近一次提交距今 232 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -13311,7 +13282,7 @@
       "README 未声明所需权限",
       "检测到 27 处危险系统调用（exec/subprocess等）",
       "检测到 187 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 195 天，维护活跃度低",
+      "最近一次提交距今 196 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -13437,7 +13408,7 @@
       "检测到 44 处危险系统调用（exec/subprocess等）",
       "检测到 1 处网络外发调用且 README 无说明",
       "检测到 211 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 222 天，维护活跃度低",
+      "最近一次提交距今 223 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录"
     ],
     "owner": "adjcjh777",
@@ -13575,7 +13546,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 65,
+        "score": 66,
         "weight": "30%"
       },
       "reputation": {
@@ -13586,7 +13557,7 @@
     "flags": [
       "检测到 2 处危险系统调用（exec/subprocess等）",
       "未检测到语义化版本号或 Release 记录",
-      "Issue 中出现 187 次安全相关负面词汇"
+      "Issue 中出现 189 次安全相关负面词汇"
     ],
     "owner": "sip-protocol",
     "repo": "sipher",
@@ -13706,7 +13677,7 @@
       "检测到 13 处危险系统调用（exec/subprocess等）",
       "检测到 1 处网络外发调用且 README 无说明",
       "检测到 19 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 222 天，维护活跃度低",
+      "最近一次提交距今 223 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -13890,7 +13861,7 @@
       "README 未声明所需权限",
       "检测到 12 处危险系统调用（exec/subprocess等）",
       "检测到 5 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 185 天，维护活跃度低"
+      "最近一次提交距今 186 天，维护活跃度低"
     ],
     "owner": "MarkQWu",
     "repo": "openclaw-skills",
@@ -13947,7 +13918,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 222 天，维护活跃度低",
+      "最近一次提交距今 223 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -14452,7 +14423,7 @@
     "flags": [
       "README 未声明所需权限",
       "检测到 188 处危险系统调用（exec/subprocess等）",
-      "最近一次提交距今 210 天，维护活跃度低",
+      "最近一次提交距今 211 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -14659,7 +14630,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 210 天，维护活跃度低",
+      "最近一次提交距今 211 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -14718,7 +14689,7 @@
     "flags": [
       "检测到 7 处危险系统调用（exec/subprocess等）",
       "检测到 37 处环境变量/文件/剪贴板访问",
-      "Issue 平均关闭时长 49 天"
+      "Issue 平均关闭时长 50 天"
     ],
     "owner": "krumjahn",
     "repo": "applehealth",
@@ -15345,7 +15316,7 @@
     },
     "flags": [
       "检测到 2 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 196 天，维护活跃度低",
+      "最近一次提交距今 197 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录"
     ],
     "owner": "gaaiyun",
@@ -15673,7 +15644,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 203 天，维护活跃度低",
+      "最近一次提交距今 204 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -15703,7 +15674,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 203 天，维护活跃度低",
+      "最近一次提交距今 204 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -15852,7 +15823,7 @@
     "flags": [
       "README 未声明所需权限",
       "检测到 3 处危险系统调用（exec/subprocess等）",
-      "最近一次提交距今 204 天，维护活跃度低",
+      "最近一次提交距今 205 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -15882,7 +15853,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 204 天，维护活跃度低",
+      "最近一次提交距今 205 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -16267,7 +16238,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 196 天，维护活跃度低",
+      "最近一次提交距今 197 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -16389,7 +16360,7 @@
       "检测到 47 处危险系统调用（exec/subprocess等）",
       "检测到 8 处网络外发调用且 README 无说明",
       "检测到 26 处环境变量/文件/剪贴板访问",
-      "最近一次提交距今 187 天，维护活跃度低",
+      "最近一次提交距今 188 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -16450,7 +16421,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 197 天，维护活跃度低",
+      "最近一次提交距今 198 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -16688,7 +16659,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 187 天，维护活跃度低",
+      "最近一次提交距今 188 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -16808,7 +16779,7 @@
     },
     "flags": [
       "README 未声明所需权限",
-      "最近一次提交距今 189 天，维护活跃度低",
+      "最近一次提交距今 190 天，维护活跃度低",
       "无已关闭 Issue 记录，响应速度未知",
       "未检测到语义化版本号或 Release 记录"
     ],
@@ -16837,7 +16808,7 @@
       }
     },
     "flags": [
-      "最近一次提交距今 189 天，维护活跃度低",
+      "最近一次提交距今 190 天，维护活跃度低",
       "未检测到语义化版本号或 Release 记录"
     ],
     "owner": "mag3nt-com",
@@ -17167,7 +17138,7 @@
     "flags": [
       "检测到 36 处危险系统调用（exec/subprocess等）",
       "检测到 15 处环境变量/文件/剪贴板访问",
-      "Issue 中出现 90 次安全相关负面词汇"
+      "Issue 中出现 95 次安全相关负面词汇"
     ],
     "owner": "karmaniverous",
     "repo": "jeeves-server",
@@ -17412,7 +17383,7 @@
     "description": "OpenClaw plugin: autonomous dev pipeline powered by Claude Code and Codex"
   },
   {
-    "total": 68,
+    "total": 69,
     "level": "REVIEW",
     "label": "⚠️  建议人工复核后使用",
     "breakdown": {
@@ -17421,7 +17392,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 61,
+        "score": 62,
         "weight": "30%"
       },
       "reputation": {
@@ -17707,7 +17678,7 @@
     "description": "An AI agent skill pack for Tavily API — search, extract, crawl, map, and deep research."
   },
   {
-    "total": 72,
+    "total": 69,
     "level": "REVIEW",
     "label": "⚠️  建议人工复核后使用",
     "breakdown": {
@@ -17720,14 +17691,15 @@
         "weight": "30%"
       },
       "reputation": {
-        "score": 85,
+        "score": 70,
         "weight": "20%"
       }
     },
     "flags": [
       "检测到 7 处危险系统调用（exec/subprocess等）",
       "检测到 1 处网络外发调用且 README 无说明",
-      "Issue 中出现 1 次安全相关负面词汇"
+      "Issue 中出现 1 次安全相关负面词汇",
+      "发布者仅有 2 个公开仓库，背景单薄"
     ],
     "owner": "lansenger-pm",
     "repo": "openclaw-lansenger-channel",
@@ -18579,7 +18551,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 37,
+        "score": 36,
         "weight": "30%"
       },
       "reputation": {
@@ -19498,7 +19470,7 @@
     "owner": "JuneYaooo",
     "repo": "gpt-image2-ppt-skills",
     "repo_url": "https://github.com/JuneYaooo/gpt-image2-ppt-skills",
-    "stars": 1554,
+    "stars": 1555,
     "description": "Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. | 把任何 .pptx 模板\"抄\"成你的 PPT：gpt-image-2 仿版式、你换内容，另含 10 套精选风格。Claude Code / OpenClaw skill. "
   },
   {
@@ -19531,7 +19503,7 @@
     "description": "LOF_Arbiter (套利)"
   },
   {
-    "total": 52,
+    "total": 53,
     "level": "CAUTION",
     "label": "🔶 仅限受控环境测试",
     "breakdown": {
@@ -19540,7 +19512,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 91,
+        "score": 92,
         "weight": "30%"
       },
       "reputation": {
@@ -20085,7 +20057,7 @@
     "description": "OpenClaw skill manifest — real-SIM SMS verification for OpenClaw agents via VirtualSMS MCP. 18 tools, 2000+ services, 145+ countries."
   },
   {
-    "total": 87,
+    "total": 86,
     "level": "SAFE",
     "label": "✅ 推荐使用",
     "breakdown": {
@@ -20094,7 +20066,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 99,
+        "score": 98,
         "weight": "30%"
       },
       "reputation": {
@@ -20890,7 +20862,7 @@
     "flags": [
       "检测到 48 处危险系统调用（exec/subprocess等）",
       "检测到 46 处环境变量/文件/剪贴板访问",
-      "Issue 中出现 26 次安全相关负面词汇"
+      "Issue 中出现 28 次安全相关负面词汇"
     ],
     "owner": "danieljustus",
     "repo": "symaira-eraseme",
@@ -20971,7 +20943,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 55,
+        "score": 54,
         "weight": "30%"
       },
       "reputation": {
@@ -21077,7 +21049,7 @@
     "owner": "sergebulaev",
     "repo": "instagram-skills",
     "repo_url": "https://github.com/sergebulaev/instagram-skills",
-    "stars": 1043,
+    "stars": 1044,
     "description": "Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts."
   },
   {
@@ -21107,7 +21079,7 @@
     "owner": "sergebulaev",
     "repo": "linkedin-skills",
     "repo_url": "https://github.com/sergebulaev/linkedin-skills",
-    "stars": 6593,
+    "stars": 6596,
     "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
   },
   {
@@ -21196,7 +21168,7 @@
     "owner": "sergebulaev",
     "repo": "tiktok-skills",
     "repo_url": "https://github.com/sergebulaev/tiktok-skills",
-    "stars": 176,
+    "stars": 177,
     "description": "TikTok marketing skills for Claude Code and Codex: 3-second video hooks, captions, trend mapping, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts."
   },
   {
@@ -21209,7 +21181,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 98,
+        "score": 97,
         "weight": "30%"
       },
       "reputation": {
@@ -21258,7 +21230,7 @@
     "description": "LNURL-auth (LUD-04) signer for LLM coding agents — Sign in with Lightning, no wallet required"
   },
   {
-    "total": 50,
+    "total": 49,
     "level": "CAUTION",
     "label": "🔶 仅限受控环境测试",
     "breakdown": {
@@ -21267,7 +21239,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 99,
+        "score": 98,
         "weight": "30%"
       },
       "reputation": {
@@ -22573,7 +22545,7 @@
       "检测到 6 处危险系统调用（exec/subprocess等）",
       "检测到 6 处网络外发调用且 README 无说明",
       "检测到 40 处环境变量/文件/剪贴板访问",
-      "Issue 平均关闭时长 50 天",
+      "Issue 平均关闭时长 51 天",
       "未检测到语义化版本号或 Release 记录"
     ],
     "owner": "aisenseapi",
@@ -22665,7 +22637,7 @@
     "owner": "jangviktor-web",
     "repo": "nihaixia",
     "repo_url": "https://github.com/jangviktor-web/nihaixia",
-    "stars": 4545,
+    "stars": 4552,
     "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127） · 1257 例结构化案例 + 243 例叙事医案 · 2,452页讲义。"
   },
   {
@@ -22734,7 +22706,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 91,
+        "score": 90,
         "weight": "30%"
       },
       "reputation": {
@@ -22994,7 +22966,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 54,
+        "score": 55,
         "weight": "30%"
       },
       "reputation": {
@@ -23057,7 +23029,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 96,
+        "score": 95,
         "weight": "30%"
       },
       "reputation": {
@@ -23262,7 +23234,7 @@
         "weight": "50%"
       },
       "maintenance": {
-        "score": 98,
+        "score": 97,
         "weight": "30%"
       },
       "reputation": {
@@ -23806,7 +23778,7 @@
     "owner": "MrGeDiao",
     "repo": "shuorenhua",
     "repo_url": "https://github.com/MrGeDiao/shuorenhua",
-    "stars": 3079,
+    "stars": 3081,
     "description": "说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English."
   },
   {
@@ -23837,7 +23809,7 @@
     "owner": "Yuan1z0825",
     "repo": "nature-skills",
     "repo_url": "https://github.com/Yuan1z0825/nature-skills",
-    "stars": 57167,
+    "stars": 57191,
     "description": "符合nature论文学术表达和科研绘图的Skill"
   },
   {
